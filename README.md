@@ -43,7 +43,7 @@ Recently, I've been focusing on **Object-Oriented Programming** with these proje
 
 
 ### Professional Goals
--  Passionate about high-scale engineering cultures, with a particular interest in the South Korean tech ecosystem.
+-  Passionate about high-scale engineering.
 -  Committed to continuous growth within international, high-performance backend teams.
 -  Focused on mastering system reliability and scalable architecture.
 
